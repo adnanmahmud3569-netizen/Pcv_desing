@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">TraceCraft</string>
+    <string name="action_share_export">Share PCB File</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_undo">Undo</string>
+    <string name="cd_redo">Redo</string>
+    <string name="cd_drc">Design Rule Check</string>
+    <string name="cd_layers">Layers and settings</string>
+    <string name="cd_export">Export Gerber and SVG</string>
+    <string name="cd_add_component">Add component</string>
+    <string name="cd_new_board">New PCB board</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_duplicate">Duplicate</string>
+    <string name="cd_rotate">Rotate 90 degrees</string>
+    <string name="cd_flip_layer">Flip side</string>
+    <string name="cd_auto_arrange">Auto arrange</string>
+    <string name="cd_inspector">Inspector</string>
+    <string name="cd_zoom_fit">Fit board to screen</string>
+    <string name="cd_menu">More options</string>
+</resources>
